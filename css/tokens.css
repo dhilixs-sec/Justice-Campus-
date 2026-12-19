@@ -1,0 +1,69 @@
+/* JUSTICE CAMPUS — Design Tokens
+ * Palette: Charcoal, Half White, Warm Taupe, Muted Gold
+ */
+:root {
+  /* Core Palette */
+  --charcoal-950: #15171A;
+  --charcoal-900: #1F2124;
+  --charcoal-800: #2A2D32;
+  --charcoal-700: #3A3E45;
+  --charcoal-600: #4C515A;
+
+  --half-white: #F7F5F0;
+  --half-white-card: #FCFBF8;
+  --half-white-soft: #EFECE4;
+  --half-white-muted: #E6E1D6;
+
+  --taupe-900: #4F463F;
+  --taupe-700: #6B6056;
+  --taupe-500: #8C7E72;
+  --taupe-300: #B8ABA0;
+  --taupe-200: #DFD7CE;
+  --taupe-100: #EDE8E1;
+
+  --gold-700: #7E6230;
+  --gold-600: #9A7B43;
+  --gold-500: #B8975A;
+  --gold-400: #C9AC74;
+  --gold-200: #E5D4B3;
+  --gold-100: #F6F0E3;
+
+  /* Harmonized Semantic Status Tokens */
+  --status-submitted-bg: #EDE8E1;
+  --status-submitted-fg: #594F46;
+  --status-review-bg: #F5EEDB;
+  --status-review-fg: #7D622D;
+  --status-progress-bg: #E4E9EE;
+  --status-progress-fg: #2E485C;
+  --status-resolved-bg: #E2ECE6;
+  --status-resolved-fg: #2E5A43;
+  --status-closed-bg: #E5E6E8;
+  --status-closed-fg: #34373D;
+  --danger-bg: #F5E4E4;
+  --danger-fg: #843131;
+  --danger-solid: #963B3B;
+
+  /* Typography */
+  --font-serif: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", "SFMono-Regular", monospace;
+
+  /* Layout & Radius */
+  --sidebar-width: 268px;
+  --topbar-height: 68px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(21, 23, 26, 0.05);
+  --shadow-sm: 0 3px 10px rgba(21, 23, 26, 0.06);
+  --shadow-md: 0 10px 28px rgba(21, 23, 26, 0.09);
+  --shadow-lg: 0 18px 48px rgba(21, 23, 26, 0.16);
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms var(--ease);
+  --t-med: 280ms var(--ease);
+}
